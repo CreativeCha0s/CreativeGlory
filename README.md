@@ -20,9 +20,15 @@ Other Additions: Power Ups, Stamina Meter, and possibly music and additional fea
 
 ##### Title Screen
 
-![TitleScreen](https://github.com/CreativeCha0s/CreativeGlory/blob/main/images/titlescreen.png?raw=true)
+![TitleScreen](https://github.com/CreativeCha0s/CreativeGlory/blob/main/images/URGMainMenu.png?raw=true)
+
+##### Settings Screen (With Biome Selector)
+
+![Settings](https://github.com/CreativeCha0s/CreativeGlory/blob/main/images/URGSettings.png?raw=true)
 
 ##### Playing the game
+
+![RunningGame](https://github.com/CreativeCha0s/CreativeGlory/blob/main/images/URGGameplay1.png?raw=true)
 
 ![RunningGame](https://github.com/CreativeCha0s/CreativeGlory/blob/main/images/runninggame.png?raw=true)
 
